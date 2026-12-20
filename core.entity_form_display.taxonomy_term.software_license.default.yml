@@ -1,0 +1,72 @@
+uuid: d038237e-8a2d-4417-9450-7a127f93d307
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.software_license.field_home_url
+    - field.field.taxonomy_term.software_license.field_spdx_url
+    - field.field.taxonomy_term.software_license.field_wikipedia_url
+    - taxonomy.vocabulary.software_license
+  module:
+    - field_layout
+    - layout_discovery
+    - link
+third_party_settings:
+  field_layout:
+    id: layout_onecol
+    settings:
+      label: ''
+id: taxonomy_term.software_license.default
+targetEntityType: taxonomy_term
+bundle: software_license
+mode: default
+content:
+  field_home_url:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_spdx_url:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_wikipedia_url:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  description: true
+  langcode: true
+  path: true
+  revision_log_message: true

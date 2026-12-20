@@ -1,0 +1,23 @@
+uuid: 836e9966-9341-457c-8618-0d9632b7ea81
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.release
+  module:
+    - node
+id: releases
+label: Releases
+type: 'canonical_entities:node'
+pattern: '/release/[node:nid]'
+selection_criteria:
+  91a7857e-884f-41b3-86e3-3cc65c0a33bb:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      release: release
+selection_logic: and
+weight: -9
+relationships: {  }

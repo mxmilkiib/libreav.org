@@ -1,0 +1,16 @@
+uuid: da02b1aa-dbb9-4950-bea6-049223ebedfd
+langcode: en
+status: true
+dependencies: {  }
+third_party_settings: {  }
+name: min_short
+label: 'Min short - scale_crop 150x100'
+effects:
+  9282118b-b155-4843-8c31-087cf839c4b8:
+    uuid: 9282118b-b155-4843-8c31-087cf839c4b8
+    id: image_scale_and_crop
+    weight: -10
+    data:
+      width: 150
+      height: 100
+      anchor: left-top

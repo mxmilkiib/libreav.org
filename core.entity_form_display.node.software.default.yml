@@ -1,0 +1,251 @@
+uuid: 24d71596-d6b3-4158-b5cb-81e2c09962eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.software.body
+    - field.field.node.software.field_announcements
+    - field.field.node.software.field_developers
+    - field.field.node.software.field_display_title
+    - field.field.node.software.field_forum
+    - field.field.node.software.field_home_page
+    - field.field.node.software.field_license
+    - field.field.node.software.field_original_release_date
+    - field.field.node.software.field_platform
+    - field.field.node.software.field_release_feed
+    - field.field.node.software.field_rssatomfeed
+    - field.field.node.software.field_screenshot
+    - field.field.node.software.field_short_description
+    - field.field.node.software.field_software_eatures
+    - field.field.node.software.field_software_lanauge
+    - field.field.node.software.field_software_type
+    - field.field.node.software.field_source
+    - field.field.node.software.field_submitter
+    - field.field.node.software.field_youtube
+    - node.type.software
+  module:
+    - allowed_formats
+    - datetime
+    - field_layout
+    - layout_discovery
+    - link
+    - media_library
+    - path
+    - text_with_summary
+    - youtube
+third_party_settings:
+  field_layout:
+    id: layout_threecol_33_34_33
+    settings:
+      label: ''
+id: node.software.default
+targetEntityType: node
+bundle: software
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 7
+    region: first
+    settings:
+      rows: 20
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings:
+      allowed_formats:
+        hide_help: '0'
+        hide_guidelines: '0'
+  created:
+    type: datetime_timestamp
+    weight: 2
+    region: first
+    settings: {  }
+    third_party_settings: {  }
+  field_announcements:
+    type: link_default
+    weight: 11
+    region: first
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_developers:
+    type: entity_reference_autocomplete
+    weight: 14
+    region: first
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_forum:
+    type: link_default
+    weight: 17
+    region: first
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_home_page:
+    type: link_default
+    weight: 9
+    region: first
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_license:
+    type: options_select
+    weight: 13
+    region: first
+    settings: {  }
+    third_party_settings: {  }
+  field_original_release_date:
+    type: datetime_default
+    weight: 15
+    region: first
+    settings: {  }
+    third_party_settings: {  }
+  field_platform:
+    type: options_buttons
+    weight: 20
+    region: second
+    settings: {  }
+    third_party_settings: {  }
+  field_release_feed:
+    type: entity_reference_autocomplete
+    weight: 19
+    region: first
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_rssatomfeed:
+    type: link_default
+    weight: 12
+    region: first
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_screenshot:
+    type: media_library_widget
+    weight: 23
+    region: second
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_short_description:
+    type: string_textfield
+    weight: 8
+    region: first
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_software_eatures:
+    type: options_buttons
+    weight: 25
+    region: third
+    settings: {  }
+    third_party_settings: {  }
+  field_software_lanauge:
+    type: options_buttons
+    weight: 22
+    region: second
+    settings: {  }
+    third_party_settings: {  }
+  field_software_type:
+    type: options_buttons
+    weight: 21
+    region: second
+    settings: {  }
+    third_party_settings: {  }
+  field_source:
+    type: link_default
+    weight: 10
+    region: first
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_submitter:
+    type: string_textfield
+    weight: 18
+    region: first
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_youtube:
+    type: youtube
+    weight: 24
+    region: second
+    settings:
+      placeholder_url: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 16
+    region: first
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 5
+    region: first
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 3
+    region: first
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: first
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 4
+    region: first
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: first
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: first
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  field_display_title: true
+  moderation_state: true
+  revision_log: true

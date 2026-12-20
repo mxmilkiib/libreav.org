@@ -1,0 +1,29 @@
+uuid: 64e1979f-98be-495d-8677-edcb92ec491b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_license
+    - node.type.software
+    - taxonomy.vocabulary.software_license
+id: node.software.field_license
+field_name: field_license
+entity_type: node
+bundle: software
+label: License
+description: 'Start typing and it will autocomplete. Leave blank if unknown.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      software_license: software_license
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

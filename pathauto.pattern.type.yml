@@ -1,0 +1,23 @@
+uuid: 6c36d419-7e9a-4c3c-a908-1ceed29ce38d
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.software_type
+  module:
+    - taxonomy
+id: type
+label: 'Software type'
+type: 'canonical_entities:taxonomy_term'
+pattern: '/type/[term:name]'
+selection_criteria:
+  45c843a9-764f-407b-af94-bc0563a5e048:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      software_type: software_type
+selection_logic: and
+weight: -7
+relationships: {  }

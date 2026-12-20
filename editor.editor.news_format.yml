@@ -1,0 +1,25 @@
+uuid: 886a0c88-cee8-487a-ad1f-8e500c1561a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.news_format
+  module:
+    - ckeditor5
+format: news_format
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - bold
+      - italic
+      - drupalLink
+      - bulletedList
+      - numberedList
+      - blockQuote
+      - drupalInsertImage
+      - sourceEditing
+      - autoformat
+  plugins: {  }
+image_upload:
+  status: false

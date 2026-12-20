@@ -1,0 +1,23 @@
+uuid: 41ab2108-ff8f-4c7b-b86a-71bdf19ee8e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_announcement
+    - node.type.release
+  module:
+    - link
+id: node.release.field_announcement
+field_name: field_announcement
+entity_type: node
+bundle: release
+label: Announcement
+description: 'Only complete here if there is a release specific announcement!'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

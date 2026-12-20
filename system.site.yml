@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: yTxtFqBHnEWxQswuWvkjE8mKw2t8oKuCL1q8KnfHuGE
+langcode: en
+uuid: 3f3b235f-4c79-4a53-9fa8-c8fe00ee0cce
+name: LibreAV.org
+mail: libreav@thingsandstuff.org
+slogan: 'Free & Open Source Software - Updates & Resources for AV Life'
+page:
+  403: ''
+  404: ''
+  front: /updates
+weight_select_max: 100
+default_langcode: en
+mail_notification: ''

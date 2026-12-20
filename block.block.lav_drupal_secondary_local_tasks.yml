@@ -1,0 +1,22 @@
+uuid: 416a3d91-41bf-44f5-9241-f52a7e06180f
+langcode: en
+status: true
+dependencies:
+  theme:
+    - lav_drupal
+_core:
+  default_config_hash: D_hUB_AW2IvKbVo3lVG-B2KfTsX6xJ-CxfOcRYUnL3E
+id: lav_drupal_secondary_local_tasks
+theme: lav_drupal
+region: highlighted
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Secondary tabs'
+  label_display: '0'
+  provider: core
+  primary: false
+  secondary: true
+visibility: {  }

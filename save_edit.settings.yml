@@ -1,0 +1,10 @@
+_core:
+  default_config_hash: nNcqzC75Ga_iQShU0PBJRKk48eiw1ArP7A3xAL5Lveg
+button_value: 'Save & Edit'
+button_weight: '-1'
+gin_primary: false
+unpublish: false
+unpublish_new_only: false
+hide_default_save: false
+enable_node_types_automatically: false
+node_types: {  }

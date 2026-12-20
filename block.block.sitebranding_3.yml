@@ -1,0 +1,23 @@
+uuid: fc6d3a0a-4d93-492b-a16a-d60cc1463c26
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - lav_drupal
+id: sitebranding_3
+theme: lav_drupal
+region: header
+weight: 10
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: false
+  use_site_name: false
+  use_site_slogan: true
+visibility: {  }

@@ -1,0 +1,34 @@
+uuid: e862bd34-267d-47b2-b745-a38f08aa0ad9
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+  module:
+    - ckeditor5
+_core:
+  default_config_hash: AqlPmO16LvJI4D0Ih6u4GFQIzqr5OnLgAUSjcUGWk2g
+format: basic_html
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - bold
+      - italic
+      - drupalLink
+      - bulletedList
+      - numberedList
+      - blockQuote
+      - drupalInsertImage
+      - heading
+      - autoformat
+      - sourceEditing
+  plugins: {  }
+image_upload:
+  status: true
+  scheme: public
+  directory: inline-images
+  max_size: null
+  max_dimensions:
+    width: null
+    height: null

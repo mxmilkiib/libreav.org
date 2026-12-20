@@ -1,0 +1,21 @@
+uuid: d2240cb2-7e87-4acc-af65-e35eb0ec4719
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_video
+    - node.type.videos
+  module:
+    - youtube
+id: node.videos.field_video
+field_name: field_video
+entity_type: node
+bundle: videos
+label: Video
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: youtube

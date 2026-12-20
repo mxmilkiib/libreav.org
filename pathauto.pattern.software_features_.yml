@@ -1,0 +1,23 @@
+uuid: fc96ccf3-5851-4726-9702-d1e755d016a7
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.software_features
+  module:
+    - taxonomy
+id: software_features_
+label: 'Software features '
+type: 'canonical_entities:taxonomy_term'
+pattern: '/features/[term:name]'
+selection_criteria:
+  32e66b33-5722-4205-8ab3-f657bf1007ef:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      software_features: software_features
+selection_logic: and
+weight: -6
+relationships: {  }

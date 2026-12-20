@@ -1,0 +1,54 @@
+uuid: 6c5dcb87-2fdd-4083-b7a5-5fd26f422ca9
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.software
+  module:
+    - content_moderation
+_core:
+  default_config_hash: Ln7YAg2WXZ-5wn9ib-v9qOKFxF2YZLnwSKtX-V455hE
+id: editorial
+label: 'Public Software submission'
+type: content_moderation
+type_settings:
+  states:
+    draft:
+      label: Draft
+      weight: -5
+      published: false
+      default_revision: false
+    published:
+      label: Published
+      weight: 0
+      published: true
+      default_revision: true
+  transitions:
+    create_new_draft:
+      label: 'Create New Draft'
+      from:
+        - draft
+      to: draft
+      weight: -2
+    publish:
+      label: Publish
+      from:
+        - draft
+      to: published
+      weight: -1
+    unpublish:
+      label: Unpublish
+      from:
+        - published
+      to: draft
+      weight: 1
+    update:
+      label: Update
+      from:
+        - published
+      to: published
+      weight: 0
+  entity_types:
+    node:
+      - software
+  default_moderation_state: draft

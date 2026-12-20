@@ -1,0 +1,11 @@
+uuid: 2fb1fcd5-5ae3-48f4-bc99-1ce43f5b60cb
+langcode: en
+status: true
+dependencies:
+  module:
+    - feeds
+id: feeds_feed_import_action
+label: 'Import selected feeds'
+type: feeds_feed
+plugin: feeds_feed_import_action
+configuration: {  }

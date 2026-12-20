@@ -1,0 +1,11 @@
+uuid: ab22c2d5-a5cb-4557-b1d2-96d72d3d67a2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.software
+label: Software
+description: null
+targetEntityType: node
+cache: true

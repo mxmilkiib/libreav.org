@@ -1,0 +1,9 @@
+uuid: 2eeeda9c-7138-4bf9-af5c-408b19927d53
+langcode: en
+status: true
+dependencies: {  }
+name: 'Software language/DSL'
+vid: software_language
+description: null
+weight: -9
+new_revision: false

@@ -1,0 +1,21 @@
+uuid: 4a0ec732-f70b-48d3-8894-b6077b52fbc7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_feeds_news_updated
+    - node.type.news_item
+  module:
+    - datetime
+id: node.news_item.field_feeds_news_updated
+field_name: field_feeds_news_updated
+entity_type: node
+bundle: news_item
+label: Updated
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

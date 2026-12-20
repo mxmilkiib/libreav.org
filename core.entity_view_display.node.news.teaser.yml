@@ -1,0 +1,37 @@
+uuid: fc1c6cbb-c0e6-402a-aae9-adf8e2d8318e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.news.body
+    - field.field.node.news.field_display_title
+    - field.field.node.news.field_site_version
+    - field.field.node.news.field_tag
+    - node.type.news
+  module:
+    - text_with_summary
+    - user
+id: node.news.teaser
+targetEntityType: node
+bundle: news
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_display_title: true
+  field_site_version: true
+  field_tag: true
+  langcode: true

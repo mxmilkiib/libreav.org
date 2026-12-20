@@ -1,0 +1,18 @@
+uuid: ffcb3d9e-927a-4793-96f5-5142b50b9ab2
+langcode: en
+status: true
+dependencies:
+  module: {  }
+third_party_settings: {  }
+name: scale_n_crop_550
+label: 'Scale n Crop 515'
+effects:
+  cb26a118-8ded-40b4-b4ac-04de4ca56713:
+    uuid: cb26a118-8ded-40b4-b4ac-04de4ca56713
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 515
+      height: 515
+      anchor: left-top
+pipeline: __default__

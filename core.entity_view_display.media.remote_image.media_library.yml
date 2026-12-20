@@ -1,0 +1,35 @@
+uuid: 5a3572df-c658-447a-ab2b-934efb10e2f6
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.media_library
+    - field.field.media.remote_image.field_media_image
+    - field.field.media.remote_image.field_remote
+    - image.style.medium
+    - media.type.remote_image
+  module:
+    - image
+id: media.remote_image.media_library
+targetEntityType: media
+bundle: remote_image
+mode: media_library
+content:
+  thumbnail:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_media_image: true
+  field_remote: true
+  langcode: true
+  name: true
+  uid: true

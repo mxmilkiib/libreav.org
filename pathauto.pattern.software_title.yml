@@ -1,0 +1,23 @@
+uuid: d10bce40-5280-4547-b057-fa8748207dc0
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.software
+  module:
+    - node
+id: software_title
+label: 'Software title'
+type: 'canonical_entities:node'
+pattern: '/software/[node:title]'
+selection_criteria:
+  31067fa4-bf62-466a-8e28-9696e6f3a72a:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      software: software
+selection_logic: and
+weight: -10
+relationships: {  }

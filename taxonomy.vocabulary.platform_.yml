@@ -1,0 +1,15 @@
+uuid: 8b6cdb15-fc0a-4764-9b00-be785a77f57a
+langcode: en
+status: true
+dependencies:
+  module:
+    - taxonomy_unique
+third_party_settings:
+  taxonomy_unique:
+    enabled: true
+    message: 'Term %term already exists in vocabulary %vocabulary.'
+name: 'Platform support'
+vid: platform_
+description: null
+weight: -10
+new_revision: false

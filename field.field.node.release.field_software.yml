@@ -1,0 +1,28 @@
+uuid: cbfed62f-9c6f-41f4-9fe7-e9005788e3d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_software
+    - node.type.release
+    - node.type.software
+id: node.release.field_software
+field_name: field_software
+entity_type: node
+bundle: release
+label: Software
+description: 'The software the release is related to.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      software: software
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

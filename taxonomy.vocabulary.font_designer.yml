@@ -1,0 +1,11 @@
+uuid: 4620ae30-59d2-4b82-bdec-3dea9b5384df
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: pI1pC9aHpWXj-s55yPTXAPuLNFuQd1lXsgqzeQR5H88
+name: 'Font Designer'
+vid: font_designer
+description: 'Font Designer'
+weight: 0
+new_revision: false

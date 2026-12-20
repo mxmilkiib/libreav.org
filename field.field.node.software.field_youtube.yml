@@ -1,0 +1,21 @@
+uuid: 21ae5b68-69cd-4e4c-b84a-508fa3b0cf8f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_youtube
+    - node.type.software
+  module:
+    - youtube
+id: node.software.field_youtube
+field_name: field_youtube
+entity_type: node
+bundle: software
+label: 'YouTube videos'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: youtube

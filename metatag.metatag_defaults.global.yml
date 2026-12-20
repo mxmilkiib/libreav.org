@@ -1,0 +1,17 @@
+uuid: d4ae5c52-6b3f-41e6-b39c-22afa0b6a99b
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: sL588ui1E_8-2c_UupwyYxcqX2OVyMFp3HTLbbFqvPc
+id: global
+label: Global
+tags:
+  title: '[current-page:title] - LibreAV.org'
+  keywords: 'free software, open source, libre, audio, visual, video, software, plugins, linux, libre, jack, lv2, nsm'
+  canonical_url: '[current-page:url]'
+  description: 'LibreAV is a site to provide information about the Free and Open Source Software ecosystem for audio and visual needs. This is a very new site so things are very likely to change. Audio content is an initial focus, with further content and theming to happen in due course.'
+  mask_icon:
+    href: ''
+    color: ''
+title: ''

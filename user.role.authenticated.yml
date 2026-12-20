@@ -1,0 +1,48 @@
+uuid: 6c9f3dba-6bcd-416d-9ced-5f68ab1561e8
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.software_description
+    - media.type.image
+    - node.type.feedback
+    - node.type.software
+    - taxonomy.vocabulary.developer_s_
+    - taxonomy.vocabulary.software_license
+    - workflows.workflow.editorial
+  module:
+    - content_moderation
+    - file
+    - filter
+    - media
+    - node
+    - save_edit
+    - system
+    - taxonomy
+    - toolbar
+_core:
+  default_config_hash: btW6TFHajhy7Eo6YUvdFiPh4TcPggo8GBXYctjV6zag
+id: authenticated
+label: 'Authenticated user'
+weight: -9
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access toolbar'
+  - 'change own username'
+  - 'create feedback content'
+  - 'create image media'
+  - 'create media'
+  - 'create software content'
+  - 'create terms in developer_s_'
+  - 'create terms in software_license'
+  - 'delete own files'
+  - 'delete own image media'
+  - 'edit any software content'
+  - 'use editorial transition create_new_draft'
+  - 'use editorial transition update'
+  - 'use save and edit'
+  - 'use text format software_description'
+  - 'view any unpublished content'
+  - 'view latest version'
+  - 'view media'

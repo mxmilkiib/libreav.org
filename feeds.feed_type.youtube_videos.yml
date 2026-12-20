@@ -1,0 +1,57 @@
+uuid: d831fd95-6c51-486c-8cec-aedf7439cf5d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.videos.field_video
+    - node.type.videos
+  module:
+    - custom_feeds_youtube
+    - node
+    - youtube
+label: 'YouTube videos'
+id: youtube_videos
+description: 'An aggregation of various video channels from YouTube'
+help: ''
+import_period: -1
+fetcher: feeds_youtube_fetcher
+fetcher_configuration:
+  google_developer_key: ''
+  google_oauth_client_id: 1043546157866-pg8990fbl6h0k45lhp9ekaoe1u7n87ho.apps.googleusercontent.com
+  google_oauth_client_secret: ''
+  import_video_limit: '50'
+  results_per_page: '50'
+parser: syndication
+parser_configuration: {  }
+processor: 'entity:node'
+processor_configuration:
+  values:
+    type: videos
+  langcode: en
+  update_existing: 0
+  update_non_existent: _keep
+  skip_hash_check: false
+  authorize: true
+  expire: -1
+  owner_feed_author: false
+  owner_id: 0
+custom_sources:
+  thumbnail:
+    value: Thumbnail
+    label: Thumbnail
+    machine_name: thumbnail
+mappings:
+  -
+    target: field_video
+    map:
+      input: url
+      video_id: guid
+    settings:
+      language: null
+  -
+    target: title
+    map:
+      value: title
+    settings:
+      language: null
+    unique: {  }

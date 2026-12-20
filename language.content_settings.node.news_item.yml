@@ -1,0 +1,11 @@
+uuid: 274ad031-c31b-48fb-b58d-697481459a1b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.news_item
+id: node.news_item
+target_entity_type_id: node
+target_bundle: news_item
+default_langcode: site_default
+language_alterable: false

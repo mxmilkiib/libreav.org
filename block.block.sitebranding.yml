@@ -1,0 +1,23 @@
+uuid: 1b359541-723d-4f7c-90af-7f3ba511d5f3
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - claro
+id: sitebranding
+theme: claro
+region: breadcrumb
+weight: -5
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: false
+  use_site_name: true
+  use_site_slogan: true
+visibility: {  }

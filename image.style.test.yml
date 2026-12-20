@@ -1,0 +1,17 @@
+uuid: 56588d5e-66b2-445a-ab5c-e915b0fffa15
+langcode: en
+status: true
+dependencies:
+  module: {  }
+third_party_settings: {  }
+name: test
+label: '600x600 + Overlay title on image'
+effects:
+  e985cf9c-9371-4d04-90b1-d1a49a82ee32:
+    uuid: e985cf9c-9371-4d04-90b1-d1a49a82ee32
+    id: image_scale_and_crop
+    weight: -10
+    data:
+      width: 600
+      height: 600
+      anchor: left-top

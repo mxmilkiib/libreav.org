@@ -1,0 +1,28 @@
+uuid: 954467dd-86e8-4628-942a-fe63c470a605
+langcode: en
+status: true
+dependencies:
+  config:
+    - feeds.feed_type.releases_info
+    - field.storage.feeds_feed.field_software
+    - node.type.software
+id: feeds_feed.releases_info.field_software
+field_name: field_software
+entity_type: feeds_feed
+bundle: releases_info
+label: Software
+description: 'Software entry relating to the feed.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      software: software
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

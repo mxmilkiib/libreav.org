@@ -1,0 +1,23 @@
+uuid: 457a6a5c-12fd-4b56-b171-640218e7af77
+langcode: en
+status: true
+dependencies:
+  module:
+    - field_permissions
+    - file
+    - media
+    - node
+id: creator
+label: Editor
+weight: -8
+is_admin: null
+permissions:
+  - 'access content overview'
+  - 'access media overview'
+  - 'create field_release_feed'
+  - 'delete media'
+  - 'delete own files'
+  - 'edit field_release_feed'
+  - 'edit own field_release_feed'
+  - 'update any media'
+  - 'update media'

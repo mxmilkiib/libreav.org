@@ -1,0 +1,17 @@
+uuid: e8c06b8e-5300-42d7-8800-4495a7a2f071
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Software
+type: software
+description: 'An application, plugin, or distribution.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

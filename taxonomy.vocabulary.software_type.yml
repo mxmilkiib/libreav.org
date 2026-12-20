@@ -1,0 +1,9 @@
+uuid: 5ba67ce3-04f2-45c6-8aa4-f3fe47062b32
+langcode: en
+status: true
+dependencies: {  }
+name: 'Software type'
+vid: software_type
+description: null
+weight: -8
+new_revision: false

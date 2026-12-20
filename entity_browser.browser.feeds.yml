@@ -1,0 +1,18 @@
+uuid: 709b9dc4-af6d-4c67-ac2c-0ec38009fff9
+langcode: en
+status: true
+dependencies: {  }
+name: feeds
+label: Feeds
+display: modal
+display_configuration:
+  width: '650'
+  height: '500'
+  link_text: 'Select entities'
+  auto_open: false
+  use_admin_theme: false
+selection_display: no_display
+selection_display_configuration: {  }
+widget_selector: tabs
+widget_selector_configuration: {  }
+widgets: {  }

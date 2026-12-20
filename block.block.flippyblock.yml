@@ -1,0 +1,29 @@
+uuid: 083c8464-e2f4-4204-85ec-77ab7d987c27
+langcode: en
+status: true
+dependencies:
+  module:
+    - ctools
+    - flippy
+    - node
+  theme:
+    - claro
+id: flippyblock
+theme: claro
+region: content
+weight: 0
+provider: null
+plugin: flippy_block
+settings:
+  id: flippy_block
+  label: 'Flippy Block'
+  label_display: '0'
+  provider: flippy
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      software: software

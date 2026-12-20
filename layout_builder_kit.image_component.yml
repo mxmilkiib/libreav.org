@@ -1,0 +1,5 @@
+layout_builder_kit:
+  image_location: layout_builder_kit
+  image_extensions: 'gif png jpg jpeg webp'
+_core:
+  default_config_hash: fvAlB13C0oYsJ8_EcUw3R9bwsIYPW3iAfhGLSl4TP3g

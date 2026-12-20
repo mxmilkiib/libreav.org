@@ -1,0 +1,287 @@
+uuid: 194d82f8-017b-4532-8473-0e3877b46405
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.release.body
+    - field.field.node.release.field_announcement
+    - field.field.node.release.field_guid
+    - field.field.node.release.field_releasedate
+    - field.field.node.release.field_software
+    - field.field.node.release.field_version
+    - node.type.release
+  module:
+    - feeds_tamper
+    - node
+third_party_settings:
+  feeds_tamper:
+    tampers:
+      c85e1227-4461-40b6-9537-2f5bbb12c3e6:
+        text: '[parent:field_software]'
+        uuid: c85e1227-4461-40b6-9537-2f5bbb12c3e6
+        plugin: rewrite
+        source: 'parent:field_software'
+        weight: -9
+        label: Rewrite
+      1c424a63-0b7b-4734-8c38-c818768e1f2c:
+        invert: false
+        uuid: 1c424a63-0b7b-4734-8c38-c818768e1f2c
+        plugin: required
+        source: content
+        weight: -8
+        label: Required
+      e3a58c0e-9201-498c-92bc-4e79b78f1688:
+        find: 'Signed-off-by: falkTX falktx@falktx.com'
+        replace: ''
+        case_sensitive: false
+        word_boundaries: false
+        whole: true
+        uuid: e3a58c0e-9201-498c-92bc-4e79b78f1688
+        plugin: find_replace
+        source: content
+        weight: -9
+        label: 'Find replace remove "Signed-off-by: falkTX falktx@falktx.com"'
+      ce361483-c942-4508-9b95-71a484401d44:
+        words: français
+        word_boundaries: false
+        exact: false
+        case_sensitive: false
+        invert: true
+        word_list:
+          - français
+        regex: false
+        function: mb_stripos
+        uuid: ce361483-c942-4508-9b95-71a484401d44
+        plugin: keyword_filter
+        source: content
+        weight: -7
+        label: 'Keyword filter "français"'
+      568f47f7-c975-4c36-ab1b-57193172fd56:
+        find: '1 post - 1 participant'
+        replace: ''
+        case_sensitive: false
+        word_boundaries: false
+        whole: false
+        uuid: 568f47f7-c975-4c36-ab1b-57193172fd56
+        plugin: find_replace
+        source: content
+        weight: -6
+        label: 'Find replace remove "1 post - 1 participant"'
+      da63ec94-8a64-45fb-8677-88aa8861e903:
+        find: '/Please use the attached(.*)/'
+        replace: ''
+        limit: null
+        uuid: da63ec94-8a64-45fb-8677-88aa8861e903
+        plugin: find_replace_regex
+        source: content
+        weight: -5
+        label: 'Find replace REGEX "^Please use the attached(.*)$"'
+      39072144-e2e8-44c9-8924-1adb8987d6ff:
+        invert: false
+        uuid: 39072144-e2e8-44c9-8924-1adb8987d6ff
+        plugin: required
+        source: 'parent:field_software'
+        weight: -10
+        label: Required
+      9837e642-43b2-4905-83e4-66ccf32cc0bd:
+        find: '/^(?i)v|r(?-i)(.+)$/'
+        replace: $1
+        limit: 1
+        uuid: 9837e642-43b2-4905-83e4-66ccf32cc0bd
+        plugin: find_replace_regex
+        source: guid
+        weight: -7
+        label: 'Find replace REGEX remove leading: v V r R'
+      578e4f93-4a15-4fd0-b077-97befd24d9b4:
+        find: '/^tag:.+\/(.+)$/'
+        replace: $1
+        limit: 1
+        uuid: 578e4f93-4a15-4fd0-b077-97befd24d9b4
+        plugin: find_replace_regex
+        source: guid
+        weight: -10
+        label: 'Find replace REGEX leading: tag: etc.'
+      2f0eb3eb-6b8b-4c21-a604-4ed09c358856:
+        find: '/^https:.+\/(.+)$/'
+        replace: $1
+        limit: 1
+        uuid: 2f0eb3eb-6b8b-4c21-a604-4ed09c358856
+        plugin: find_replace_regex
+        source: guid
+        weight: -9
+        label: 'Find replace REGEX remove leading: https etc.'
+      cfa6727f-7d5c-490b-ac20-0a9dd298d763:
+        find: '/(?i)release|version(?-i)(.+)/'
+        replace: $1
+        limit: 1
+        uuid: cfa6727f-7d5c-490b-ac20-0a9dd298d763
+        plugin: find_replace_regex
+        source: guid
+        weight: -8
+        label: 'Find replace REGEX remove leading release'
+      76a21154-7593-4c6e-a8fc-b90bc66368f8:
+        find: /^-|_(.+)$/
+        replace: $1
+        limit: 1
+        uuid: 76a21154-7593-4c6e-a8fc-b90bc66368f8
+        plugin: find_replace_regex
+        source: guid
+        weight: -6
+        label: 'Find replace REGEX remove leading: -'
+      fe3d3208-a74f-4161-9ef2-09644de3f617:
+        find: /_/
+        replace: .
+        limit: null
+        uuid: fe3d3208-a74f-4161-9ef2-09644de3f617
+        plugin: find_replace_regex
+        source: guid
+        weight: -5
+        label: 'Find replace REGEX replace all _ with .'
+      6764467a-265f-4228-8d2a-f7b7988be592:
+        invert: false
+        uuid: 6764467a-265f-4228-8d2a-f7b7988be592
+        plugin: required
+        source: guid
+        weight: -3
+        label: Required
+      860eabfd-70d9-4ca5-ad36-0d96414185a5:
+        find: '/(^[0-9].+)$/'
+        replace: $1
+        limit: 1
+        uuid: 860eabfd-70d9-4ca5-ad36-0d96414185a5
+        plugin: find_replace_regex
+        source: guid
+        weight: -4
+        label: 'Find replace REGEX clear unpure strings'
+      00a268ce-4bbe-4e58-97a4-ff589809ba57:
+        invert: false
+        uuid: 00a268ce-4bbe-4e58-97a4-ff589809ba57
+        plugin: required
+        source: title
+        weight: -6
+        label: Required
+      f4170485-d039-48dd-9d76-8f00183f7f43:
+        find: '/^\s*\D+\s*$/'
+        replace: $1
+        limit: 1
+        uuid: f4170485-d039-48dd-9d76-8f00183f7f43
+        plugin: find_replace_regex
+        source: title
+        weight: -10
+        label: 'Find replace REGEX make sure there''s a number /^\s*\D+\s*$/'
+      dc538f74-b1b0-4262-8442-f6acd6a9919a:
+        find: '/^(?>[a-zA-Z\h-]*([VvRr]?\d+(?:\S+\d+)+)|^(\d+)\D+|^(?>\D+\h)+(\d+))(?>\h-)?((?i)(?>\h?-?Public |\h?-?Private |\h?-?Alpha|\h?-?Beta|\h?-?Release Candidate|\h?-?RC)*(?-i)(?>(?>\h\d)*|(?>[\d.])*)\d*).*[\w\d]*$/'
+        replace: $1$2$3$4
+        limit: 1
+        uuid: dc538f74-b1b0-4262-8442-f6acd6a9919a
+        plugin: find_replace_regex
+        source: title
+        weight: -9
+        label: 'Find replace REGEX the big one'
+      ff473f82-1e15-43b0-82cb-18522b37cf41:
+        find: '/^\D+[\d\D]*$/'
+        replace: $1
+        limit: null
+        uuid: ff473f82-1e15-43b0-82cb-18522b37cf41
+        plugin: find_replace_regex
+        source: title
+        weight: -7
+        label: "Find replace REGEX double-check it's parsed"
+      60aa64c7-79ec-4eaa-a205-18795be9dea7:
+        find: _
+        replace: .
+        case_sensitive: false
+        word_boundaries: false
+        whole: false
+        uuid: 60aa64c7-79ec-4eaa-a205-18795be9dea7
+        plugin: find_replace
+        source: title
+        weight: -8
+        label: 'Find replace _ with .'
+label: 'Releases info'
+id: releases_info
+description: 'Feeds with information about software releases.'
+help: ''
+import_period: 86400
+fetcher: http
+fetcher_configuration:
+  auto_detect_feeds: false
+  use_pubsubhubbub: false
+  always_download: true
+  fallback_hub: 'https://pubsubhubbub.appspot.com/'
+  request_timeout: 30
+parser: syndication
+parser_configuration: {  }
+processor: 'entity:node'
+processor_configuration:
+  values:
+    type: release
+  langcode: en
+  insert_new: 1
+  update_existing: 2
+  update_non_existent: _keep
+  skip_hash_check: false
+  authorize: false
+  expire: -1
+  owner_feed_author: false
+  owner_id: 1
+custom_sources:
+  feed_updated:
+    value: 'Feed: updated'
+    label: 'Feed: updated'
+    machine_name: feed_updated
+  updated:
+    value: Updated
+    label: Updated
+    machine_name: updated
+  published:
+    value: Published
+    label: Published
+    machine_name: published
+mappings:
+  -
+    target: body
+    map:
+      value: content
+      summary: ''
+    settings:
+      language: ''
+      format: news_format
+  -
+    target: field_software
+    map:
+      target_id: 'parent:field_software'
+    settings:
+      language: ''
+      reference_by: nid
+      feeds_item: guid
+      autocreate: 0
+  -
+    target: field_announcement
+    map:
+      uri: url
+      title: ''
+    settings:
+      language: null
+  -
+    target: field_releasedate
+    map:
+      value: updated
+    settings:
+      language: null
+      timezone: UTC
+  -
+    target: field_version
+    map:
+      value: title
+    settings:
+      language: null
+    unique:
+      value: '1'
+  -
+    target: field_guid
+    map:
+      value: guid
+    settings:
+      language: null
+    unique: {  }

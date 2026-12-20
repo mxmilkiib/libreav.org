@@ -1,0 +1,11 @@
+uuid: 3a3f199d-32fe-4f4f-9c1e-6b451e1384ea
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Ru_sLk23k0y0qP3eHlcWUNAgbWpIHOwXE3ocJgygqnM
+name: 'Languages Supported'
+vid: languages_supported
+description: 'The languages supported by the font.'
+weight: 0
+new_revision: false

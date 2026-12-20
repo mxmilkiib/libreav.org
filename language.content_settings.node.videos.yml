@@ -1,0 +1,11 @@
+uuid: b51abcc5-e1b1-4d8f-9d73-1a05bba1ad45
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.videos
+id: node.videos
+target_entity_type_id: node
+target_bundle: videos
+default_langcode: site_default
+language_alterable: false

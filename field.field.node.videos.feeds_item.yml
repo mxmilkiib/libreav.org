@@ -1,0 +1,23 @@
+uuid: b6177700-c331-4a93-9c5b-741e4cec614d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.feeds_item
+    - node.type.videos
+  module:
+    - feeds
+id: node.videos.feeds_item
+field_name: feeds_item
+entity_type: node
+bundle: videos
+label: 'Feeds item'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:feeds_feed'
+  handler_settings: {  }
+field_type: feeds_item

@@ -1,0 +1,466 @@
+uuid: e595b041-212f-4f27-8e49-9575b467519e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.software.body
+    - field.field.node.software.field_announcements
+    - field.field.node.software.field_developers
+    - field.field.node.software.field_display_title
+    - field.field.node.software.field_forum
+    - field.field.node.software.field_home_page
+    - field.field.node.software.field_license
+    - field.field.node.software.field_original_release_date
+    - field.field.node.software.field_platform
+    - field.field.node.software.field_release_feed
+    - field.field.node.software.field_rssatomfeed
+    - field.field.node.software.field_screenshot
+    - field.field.node.software.field_short_description
+    - field.field.node.software.field_software_eatures
+    - field.field.node.software.field_software_lanauge
+    - field.field.node.software.field_software_type
+    - field.field.node.software.field_source
+    - field.field.node.software.field_submitter
+    - field.field.node.software.field_youtube
+    - node.type.software
+    - views.view.software_releases_block
+    - views.view.title_home_page_link_block
+  module:
+    - datetime
+    - layout_builder
+    - layout_discovery
+    - user
+    - views
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: Title
+          context_mapping: {  }
+        components:
+          e54583d6-d1a9-4f08-bfd0-931af4e6c480:
+            uuid: e54583d6-d1a9-4f08-bfd0-931af4e6c480
+            region: content
+            configuration:
+              id: 'views_block:title_home_page_link_block-block_1'
+              label: ''
+              label_display: '0'
+              provider: views
+              context_mapping: {  }
+              views_label: ''
+              items_per_page: none
+            weight: 0
+            additional:
+              layout_builder_title_link_link: ''
+        third_party_settings: {  }
+      -
+        layout_id: layout_twocol_section
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          column_widths: 67-33
+        components:
+          0f92f7ce-0210-4127-9812-fb3076c9ae40:
+            uuid: 0f92f7ce-0210-4127-9812-fb3076c9ae40
+            region: first
+            configuration:
+              id: 'field_block:node:software:body'
+              label: Description
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_title_link_link: ''
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: Screenshots
+          context_mapping: {  }
+        components:
+          b5ea48f0-ef9f-43ba-9269-6340a4a5ca92:
+            uuid: b5ea48f0-ef9f-43ba-9269-6340a4a5ca92
+            region: content
+            configuration:
+              id: 'field_block:node:software:field_screenshot'
+              label: Screenshot(s)
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: media_thumbnail
+                label: hidden
+                settings:
+                  image_link: ''
+                  image_style: max_600_
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_title_link_link: ''
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: Videos
+          context_mapping: {  }
+        components:
+          908fb892-4c31-45f9-9e00-e592e533f348:
+            uuid: 908fb892-4c31-45f9-9e00-e592e533f348
+            region: content
+            configuration:
+              id: 'field_block:node:software:field_youtube'
+              label: 'YouTube videos'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: youtube_video
+                label: hidden
+                settings:
+                  youtube_size: 450x315
+                  youtube_width: ''
+                  youtube_height: ''
+                  youtube_autoplay: false
+                  youtube_mute: false
+                  youtube_loop: false
+                  youtube_controls: false
+                  youtube_autohide: false
+                  youtube_iv_load_policy: false
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_title_link_link: ''
+        third_party_settings: {  }
+      -
+        layout_id: layout_threecol_section
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          column_widths: 33-34-33
+        components:
+          c5380acb-d046-48ed-ab82-478f6d502ad2:
+            uuid: c5380acb-d046-48ed-ab82-478f6d502ad2
+            region: second
+            configuration:
+              id: 'field_block:node:software:field_software_eatures'
+              label: 'Software features'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: false
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_title_link_link: ''
+          39a5acea-8f9d-47d9-beb0-5453164208b9:
+            uuid: 39a5acea-8f9d-47d9-beb0-5453164208b9
+            region: first
+            configuration:
+              id: 'field_block:node:software:field_software_type'
+              label: 'Software type'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: false
+                third_party_settings: {  }
+            weight: 2
+            additional:
+              layout_builder_title_link_link: ''
+          0e05174e-bd48-42d5-b36c-2399ba802581:
+            uuid: 0e05174e-bd48-42d5-b36c-2399ba802581
+            region: third
+            configuration:
+              id: 'field_block:node:software:field_developers'
+              label: Developer(s)
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: false
+                third_party_settings: {  }
+            weight: 3
+            additional:
+              layout_builder_title_link_link: ''
+          34214e20-3bba-4ef6-9a49-b63a0828ab81:
+            uuid: 34214e20-3bba-4ef6-9a49-b63a0828ab81
+            region: third
+            configuration:
+              id: 'field_block:node:software:field_license'
+              label: License
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: false
+                third_party_settings: {  }
+            weight: 2
+            additional:
+              layout_builder_title_link_link: ''
+          e70383bc-47f5-4fe0-9203-e069a23ae490:
+            uuid: e70383bc-47f5-4fe0-9203-e069a23ae490
+            region: third
+            configuration:
+              id: 'field_block:node:software:field_original_release_date'
+              label: 'Original release'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: datetime_custom
+                label: above
+                settings:
+                  timezone_override: ''
+                  date_format: Y-m-d
+                third_party_settings: {  }
+            weight: 4
+            additional:
+              layout_builder_title_link_link: ''
+          2b78841a-2f88-4596-99e5-3211b759d3b7:
+            uuid: 2b78841a-2f88-4596-99e5-3211b759d3b7
+            region: first
+            configuration:
+              id: 'field_block:node:software:field_software_lanauge'
+              label: 'Software language'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: false
+                third_party_settings: {  }
+            weight: 3
+            additional:
+              layout_builder_title_link_link: ''
+          acc97602-1a6a-4189-9383-1451b8c216be:
+            uuid: acc97602-1a6a-4189-9383-1451b8c216be
+            region: first
+            configuration:
+              id: 'field_block:node:software:field_platform'
+              label: Platform
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: false
+                third_party_settings: {  }
+            weight: 1
+            additional:
+              layout_builder_title_link_link: ''
+        third_party_settings: {  }
+      -
+        layout_id: layout_twocol_section
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+          column_widths: 50-50
+        components:
+          545ce718-3aaa-46d3-9f9c-6e1ad72ba44c:
+            uuid: 545ce718-3aaa-46d3-9f9c-6e1ad72ba44c
+            region: second
+            configuration:
+              id: 'field_block:node:software:field_forum'
+              label: 'Social:'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: above
+                settings:
+                  trim_length: 80
+                  url_only: false
+                  url_plain: false
+                  rel: '0'
+                  target: '0'
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_title_link_link: ''
+          cce30794-2fdc-4c30-b57f-966b1ce5c063:
+            uuid: cce30794-2fdc-4c30-b57f-966b1ce5c063
+            region: first
+            configuration:
+              id: 'field_block:node:software:field_source'
+              label: Source
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: inline
+                settings:
+                  trim_length: 80
+                  url_only: false
+                  url_plain: false
+                  rel: '0'
+                  target: '0'
+                third_party_settings: {  }
+            weight: 0
+            additional:
+              layout_builder_title_link_link: ''
+          61fc0fe0-d90b-4018-9187-aa9d9b828fe9:
+            uuid: 61fc0fe0-d90b-4018-9187-aa9d9b828fe9
+            region: first
+            configuration:
+              id: 'field_block:node:software:field_announcements'
+              label: Announcements
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: link
+                label: inline
+                settings:
+                  trim_length: 80
+                  url_only: false
+                  url_plain: false
+                  rel: '0'
+                  target: '0'
+                third_party_settings: {  }
+            weight: 1
+            additional:
+              layout_builder_title_link_link: ''
+        third_party_settings: {  }
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+        components:
+          3975be6c-b7e5-4b93-8587-6ab9f87c6430:
+            uuid: 3975be6c-b7e5-4b93-8587-6ab9f87c6430
+            region: content
+            configuration:
+              id: 'extra_field_block:node:software:links'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 0
+            additional: {  }
+          1e88670d-68cb-4309-988d-8c608dfdae3b:
+            uuid: 1e88670d-68cb-4309-988d-8c608dfdae3b
+            region: content
+            configuration:
+              id: 'views_block:software_releases_block-block_1'
+              label: 'Recent releases:'
+              label_display: '0'
+              provider: views
+              context_mapping: {  }
+              views_label: 'Recent releases:'
+              items_per_page: none
+            weight: 4
+            additional:
+              layout_builder_title_link_link: ''
+          482bafa7-0c2e-4735-b8c5-4bd315b023a2:
+            uuid: 482bafa7-0c2e-4735-b8c5-4bd315b023a2
+            region: content
+            configuration:
+              id: 'extra_field_block:node:software:content_moderation_control'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 5
+            additional: {  }
+        third_party_settings: {  }
+id: node.software.default
+targetEntityType: node
+bundle: software
+mode: default
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_original_release_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  body: true
+  field_announcements: true
+  field_developers: true
+  field_display_title: true
+  field_forum: true
+  field_home_page: true
+  field_license: true
+  field_platform: true
+  field_release_feed: true
+  field_rssatomfeed: true
+  field_screenshot: true
+  field_short_description: true
+  field_software_eatures: true
+  field_software_lanauge: true
+  field_software_type: true
+  field_source: true
+  field_submitter: true
+  field_youtube: true
+  langcode: true
+  search_api_excerpt: true

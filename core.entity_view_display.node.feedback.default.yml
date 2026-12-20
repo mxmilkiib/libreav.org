@@ -1,0 +1,165 @@
+uuid: 58234aa9-e8cb-4b89-a9f3-be6fa0d2b41d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.feedback.body
+    - field.field.node.feedback.field_display_title
+    - field.field.node.feedback.field_e_mail
+    - field.field.node.feedback.field_feedback_subject
+    - field.field.node.feedback.field_name
+    - node.type.feedback
+  module:
+    - layout_builder
+    - layout_builder_kit
+    - layout_discovery
+    - options
+    - text
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+          context_mapping: {  }
+        components:
+          32554008-0c47-4efe-9aa1-1303a3816665:
+            uuid: 32554008-0c47-4efe-9aa1-1303a3816665
+            region: content
+            configuration:
+              id: 'extra_field_block:node:feedback:links'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 1
+            additional: {  }
+          1e3a732c-5d68-4467-9206-5e59b32e2518:
+            uuid: 1e3a732c-5d68-4467-9206-5e59b32e2518
+            region: content
+            configuration:
+              id: 'field_block:node:feedback:body'
+              label: Message
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: text_default
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          5a3caf4b-f15e-4a74-8289-fd80daeab702:
+            uuid: 5a3caf4b-f15e-4a74-8289-fd80daeab702
+            region: content
+            configuration:
+              id: 'field_block:node:feedback:field_e_mail'
+              label: E-mail
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: email_mailto
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+          d0ef1f38-0c9e-4931-a98a-03219b02c5b5:
+            uuid: d0ef1f38-0c9e-4931-a98a-03219b02c5b5
+            region: content
+            configuration:
+              id: 'field_block:node:feedback:field_name'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: string
+                label: above
+                settings:
+                  link_to_entity: false
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+          0e12c855-33be-4a2b-b95d-4ff75d28bb69:
+            uuid: 0e12c855-33be-4a2b-b95d-4ff75d28bb69
+            region: content
+            configuration:
+              id: lbk_rich_text
+              provider: layout_builder_kit
+              context_mapping: {  }
+              title: 'Rich Text (LBK)'
+              display_title: 0
+              classes: ''
+              rich_text_component_fields:
+                text_format:
+                  value: "<p>Your feedback on the site would be immensely helpful, so thanks if you give it. And thanks for visiting anyway, hope you're having a good enough day.</p>\r\n"
+                  format: basic_html
+            weight: 0
+            additional: {  }
+          12fb0528-e810-4608-a621-960fe5855dec:
+            uuid: 12fb0528-e810-4608-a621-960fe5855dec
+            region: content
+            configuration:
+              id: 'field_block:node:feedback:field_feedback_subject'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: list_default
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 5
+            additional: {  }
+        third_party_settings: {  }
+id: node.feedback.default
+targetEntityType: node
+bundle: feedback
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_e_mail:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_feedback_subject:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_display_title: true
+  langcode: true

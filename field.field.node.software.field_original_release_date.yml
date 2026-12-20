@@ -1,0 +1,21 @@
+uuid: c2845f0c-2be9-45dd-b10a-1d3389e1aefa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_original_release_date
+    - node.type.software
+  module:
+    - datetime
+id: node.software.field_original_release_date
+field_name: field_original_release_date
+entity_type: node
+bundle: software
+label: 'Original release'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

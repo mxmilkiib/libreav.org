@@ -1,0 +1,22 @@
+uuid: da511c8d-7df4-4c8e-95b7-1b3db1806161
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - neato
+_core:
+  default_config_hash: NU5A_49mwLHfs5xFzMFrZ850w9pgUolxMS9NNF3vv4c
+id: neato_help
+theme: neato
+region: header
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

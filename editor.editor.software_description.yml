@@ -1,0 +1,24 @@
+uuid: b2caf4c0-cc37-4e7c-99a1-4c175838a133
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.software_description
+  module:
+    - ckeditor5
+format: software_description
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - bold
+      - italic
+      - drupalLink
+      - bulletedList
+      - numberedList
+      - blockQuote
+      - autoformat
+      - sourceEditing
+  plugins: {  }
+image_upload:
+  status: false

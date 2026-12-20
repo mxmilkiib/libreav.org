@@ -1,0 +1,19 @@
+uuid: faff952c-ca6b-45ad-ac4f-be24d2a6e4fd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_guid
+    - node.type.release
+id: node.release.field_guid
+field_name: field_guid
+entity_type: node
+bundle: release
+label: GUID
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

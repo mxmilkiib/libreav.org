@@ -1,0 +1,8 @@
+uuid: 53fe22f7-fbcf-46ec-b4a0-7266a677dbd9
+langcode: en
+status: true
+dependencies: {  }
+id: media
+label: Media
+tags:
+  canonical_url: '[media:url]'

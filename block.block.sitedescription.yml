@@ -1,0 +1,23 @@
+uuid: 1a46d034-bf01-4f99-a81f-e0f95afe1376
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:975f688d-1291-49a7-97fb-b04baef1df59'
+  module:
+    - block_content
+  theme:
+    - lav_drupal
+id: sitedescription
+theme: lav_drupal
+region: highlighted
+weight: -2
+provider: null
+plugin: 'block_content:975f688d-1291-49a7-97fb-b04baef1df59'
+settings:
+  id: 'block_content:975f688d-1291-49a7-97fb-b04baef1df59'
+  label: 'Site description'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,19 @@
+uuid: 57d4e33e-831f-4866-8c32-0ec329081f65
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_submitter
+    - node.type.software
+id: node.software.field_submitter
+field_name: field_submitter
+entity_type: node
+bundle: software
+label: Submitter
+description: 'Your name, not required but might be helpful. This is not displayed publicly.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

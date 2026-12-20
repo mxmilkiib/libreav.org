@@ -1,0 +1,26 @@
+uuid: 83f12eb2-eadb-4bb9-acd7-735da78808f6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.software
+  module:
+    - allowed_formats
+    - text_with_summary
+id: node.software.body
+field_name: body
+entity_type: node
+bundle: software
+label: Description
+description: 'Enter a description of the software here.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats:
+    - basic_html
+field_type: text_with_summary

@@ -1,0 +1,22 @@
+uuid: 1509c6bb-6082-4e73-bd0d-0915338d5641
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - lav_drupal
+_core:
+  default_config_hash: QTwkfDaGeBUk6aerktJBDXso4fCsqLTQOuWKXE1xMPU
+id: lav_drupal_content
+theme: lav_drupal
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

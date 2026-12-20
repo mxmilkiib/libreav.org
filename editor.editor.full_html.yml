@@ -1,0 +1,41 @@
+uuid: cbe8ed50-bb8e-4b30-be23-2ed1bd270e43
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.full_html
+  module:
+    - ckeditor5
+_core:
+  default_config_hash: 967ijj7p6i7rwrYl7r08WQFeCY_c23YAh0h8u-w_CXM
+format: full_html
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - bold
+      - italic
+      - strikethrough
+      - superscript
+      - subscript
+      - '-'
+      - removeFormat
+      - drupalLink
+      - bulletedList
+      - numberedList
+      - blockQuote
+      - drupalInsertImage
+      - insertTable
+      - horizontalLine
+      - heading
+      - showBlocks
+      - sourceEditing
+  plugins: {  }
+image_upload:
+  status: true
+  scheme: public
+  directory: inline-images
+  max_size: null
+  max_dimensions:
+    width: null
+    height: null

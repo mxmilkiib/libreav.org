@@ -1,0 +1,18 @@
+uuid: 9a8e5275-376e-456b-8f6a-733b35aee4e7
+langcode: en
+status: true
+dependencies:
+  module: {  }
+third_party_settings: {  }
+name: good
+label: Good
+effects:
+  9c423b34-2871-49cf-8d45-799353da73d7:
+    uuid: 9c423b34-2871-49cf-8d45-799353da73d7
+    id: image_scale
+    weight: 1
+    data:
+      width: 500
+      height: null
+      upscale: false
+pipeline: __default__

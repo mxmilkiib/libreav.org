@@ -1,0 +1,6 @@
+status: 1
+pattern: '[feeds_feed:field_software] releases'
+escape: false
+dependencies:
+  config:
+    - feeds.feed_type.releases_info

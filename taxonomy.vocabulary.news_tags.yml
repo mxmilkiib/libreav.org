@@ -1,0 +1,9 @@
+uuid: cb6e30d7-689a-49a8-8c6b-6842295224ea
+langcode: en
+status: true
+dependencies: {  }
+name: 'News tags'
+vid: news_tags
+description: 'Tags for news posts.'
+weight: -4
+new_revision: false

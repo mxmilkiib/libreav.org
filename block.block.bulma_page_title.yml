@@ -1,0 +1,20 @@
+uuid: 08a2de27-b9b4-47f3-b5d5-634d73d66fa0
+langcode: en
+status: true
+dependencies:
+  theme:
+    - bulma
+_core:
+  default_config_hash: vKDVSFwHMcXw-AbHhOcynvv3NSyQWNLZPS605mARwDw
+id: bulma_page_title
+theme: bulma
+region: header
+weight: 0
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

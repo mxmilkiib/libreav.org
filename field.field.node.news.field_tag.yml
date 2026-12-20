@@ -1,0 +1,33 @@
+uuid: d3c46d7c-c135-4b44-9d77-f8446e94e769
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tag
+    - node.type.news
+    - taxonomy.vocabulary.news_tags
+  content:
+    - 'taxonomy_term:news_tags:f68ad0da-251a-4162-bf88-ca19dc64f6fb'
+id: node.news.field_tag
+field_name: field_tag
+entity_type: node
+bundle: news
+label: Tag
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    target_uuid: f68ad0da-251a-4162-bf88-ca19dc64f6fb
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      news_tags: news_tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

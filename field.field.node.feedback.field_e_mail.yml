@@ -1,0 +1,19 @@
+uuid: fa2b878c-a8ef-4034-b5f9-ebe5ca4a3b9d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_e_mail
+    - node.type.feedback
+id: node.feedback.field_e_mail
+field_name: field_e_mail
+entity_type: node
+bundle: feedback
+label: E-mail
+description: 'If you would like me to possibly contact you back.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

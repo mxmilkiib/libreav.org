@@ -1,0 +1,9 @@
+uuid: 7e529953-3076-41b1-8d42-ae9f517d15b5
+langcode: en
+status: true
+dependencies: {  }
+name: 'Software license'
+vid: software_license
+description: null
+weight: -6
+new_revision: false

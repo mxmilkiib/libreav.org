@@ -1,0 +1,23 @@
+uuid: 409a907d-0bbb-4ad1-a9b1-21d495ec4d88
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.feeds_item
+    - node.type.release
+  module:
+    - feeds
+id: node.release.feeds_item
+field_name: feeds_item
+entity_type: node
+bundle: release
+label: 'Feeds item'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:feeds_feed'
+  handler_settings: {  }
+field_type: feeds_item

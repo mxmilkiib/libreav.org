@@ -1,0 +1,20 @@
+uuid: e1cd14bb-748e-457c-9df6-400e7ae24134
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+id: node.field_thumbna
+field_name: field_thumbna
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

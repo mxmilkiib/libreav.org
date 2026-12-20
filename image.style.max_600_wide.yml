@@ -1,0 +1,17 @@
+uuid: eec8d605-0f92-46d3-abd8-9fb1161fb988
+langcode: en
+status: true
+dependencies:
+  module: {  }
+third_party_settings: {  }
+name: max_600_wide
+label: 'Max 450 wide'
+effects:
+  2bc7f0e1-ce01-45f4-91fe-63c29b47a05e:
+    uuid: 2bc7f0e1-ce01-45f4-91fe-63c29b47a05e
+    id: image_scale
+    weight: 1
+    data:
+      width: 450
+      height: null
+      upscale: false

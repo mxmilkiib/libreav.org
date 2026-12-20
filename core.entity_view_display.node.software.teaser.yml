@@ -1,0 +1,73 @@
+uuid: 45ef84e9-be7a-45e5-bfa8-20c411c62bea
+langcode: en
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.software.body
+    - field.field.node.software.field_announcements
+    - field.field.node.software.field_developers
+    - field.field.node.software.field_display_title
+    - field.field.node.software.field_forum
+    - field.field.node.software.field_home_page
+    - field.field.node.software.field_license
+    - field.field.node.software.field_original_release_date
+    - field.field.node.software.field_platform
+    - field.field.node.software.field_release_feed
+    - field.field.node.software.field_rssatomfeed
+    - field.field.node.software.field_screenshot
+    - field.field.node.software.field_short_description
+    - field.field.node.software.field_software_eatures
+    - field.field.node.software.field_software_lanauge
+    - field.field.node.software.field_software_type
+    - field.field.node.software.field_source
+    - field.field.node.software.field_submitter
+    - field.field.node.software.field_youtube
+    - node.type.software
+  module:
+    - text_with_summary
+    - user
+id: node.software.teaser
+targetEntityType: node
+bundle: software
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_announcements: true
+  field_developers: true
+  field_display_title: true
+  field_forum: true
+  field_home_page: true
+  field_license: true
+  field_original_release_date: true
+  field_platform: true
+  field_release_feed: true
+  field_rssatomfeed: true
+  field_screenshot: true
+  field_short_description: true
+  field_software_eatures: true
+  field_software_lanauge: true
+  field_software_type: true
+  field_source: true
+  field_submitter: true
+  field_youtube: true
+  langcode: true
+  search_api_excerpt: true

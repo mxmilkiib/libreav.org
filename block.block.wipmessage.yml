@@ -1,0 +1,23 @@
+uuid: 7ee56eb2-bee0-49ae-9c8d-77f0c179f55e
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:ce2049bd-7714-4245-9f08-a1a9a4266b1f'
+  module:
+    - block_content
+  theme:
+    - lav_drupal
+id: wipmessage
+theme: lav_drupal
+region: highlighted
+weight: -6
+provider: null
+plugin: 'block_content:ce2049bd-7714-4245-9f08-a1a9a4266b1f'
+settings:
+  id: 'block_content:ce2049bd-7714-4245-9f08-a1a9a4266b1f'
+  label: 'Header LAV message'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,20 @@
+uuid: 29827e5d-91af-4bae-bdbe-cdbae7e4efe2
+langcode: en
+status: false
+dependencies:
+  theme:
+    - lav_drupal
+_core:
+  default_config_hash: gfXKmThltk6eewwrjAEaxVPxzPEVHV1UfNjjOUQ5A7g
+id: lav_drupal_page_title
+theme: lav_drupal
+region: header
+weight: -6
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

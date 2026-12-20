@@ -1,0 +1,29 @@
+uuid: da50cd18-292e-430f-b4d1-67d194202f4a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_screenshot
+    - media.type.image
+    - node.type.software
+id: node.software.field_screenshot
+field_name: field_screenshot
+entity_type: node
+bundle: software
+label: Screenshot(s)
+description: 'An image of what the software looks like. 1) Upload, 2) Select, 3) Scroll down in the media library, 4) Insert the image. IMAGE PREVIEW IS BROKEN, IGNORE THE ERROR AFTER ADDING SCREENSHOTS'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

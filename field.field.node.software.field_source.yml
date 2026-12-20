@@ -1,0 +1,23 @@
+uuid: 2edce840-0434-44a6-a062-39314bd3f162
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source
+    - node.type.software
+  module:
+    - link
+id: node.software.field_source
+field_name: field_source
+entity_type: node
+bundle: software
+label: Source
+description: 'This is for a link to the source code repository.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

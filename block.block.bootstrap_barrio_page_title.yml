@@ -1,0 +1,20 @@
+uuid: 82cebba6-7dfc-4a4a-8cc3-89b74b672bcf
+langcode: en
+status: true
+dependencies:
+  theme:
+    - bootstrap_barrio
+_core:
+  default_config_hash: gfXKmThltk6eewwrjAEaxVPxzPEVHV1UfNjjOUQ5A7g
+id: bootstrap_barrio_page_title
+theme: bootstrap_barrio
+region: header
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

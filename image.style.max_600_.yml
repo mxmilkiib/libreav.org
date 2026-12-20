@@ -1,0 +1,18 @@
+uuid: e55185c2-efce-4751-8ccb-baf85de57e46
+langcode: en
+status: true
+dependencies:
+  module: {  }
+third_party_settings: {  }
+name: max_600_
+label: 'Max 600 tall'
+effects:
+  10bdb1f2-c12d-485e-8756-ad509d5f85ae:
+    uuid: 10bdb1f2-c12d-485e-8756-ad509d5f85ae
+    id: image_scale
+    weight: 1
+    data:
+      width: null
+      height: 600
+      upscale: false
+pipeline: __default__

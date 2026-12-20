@@ -1,0 +1,19 @@
+uuid: fbb70d8c-44a7-423d-8bd0-91f787252e8d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_version
+    - node.type.release
+id: node.release.field_version
+field_name: field_version
+entity_type: node
+bundle: release
+label: Version
+description: 'The version number of this specific release.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

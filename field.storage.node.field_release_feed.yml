@@ -1,0 +1,24 @@
+uuid: 22afea0b-c85e-4cbe-b5b9-c81129b7b174
+langcode: en
+status: true
+dependencies:
+  module:
+    - feeds
+    - field_permissions
+    - node
+third_party_settings:
+  field_permissions:
+    permission_type: custom
+id: node.field_release_feed
+field_name: field_release_feed
+entity_type: node
+type: entity_reference
+settings:
+  target_type: feeds_feed
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

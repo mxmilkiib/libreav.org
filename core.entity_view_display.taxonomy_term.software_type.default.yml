@@ -1,0 +1,50 @@
+uuid: 1fe9d3a8-567c-4d2f-9ce6-da8e5739e763
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.software_type
+  module:
+    - layout_builder
+    - layout_discovery
+    - text
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          a3e40c43-ecc2-43e8-813b-c99532a98026:
+            uuid: a3e40c43-ecc2-43e8-813b-c99532a98026
+            region: content
+            configuration:
+              id: 'field_block:taxonomy_term:software_type:description'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: text_default
+                label: hidden
+                settings: {  }
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+id: taxonomy_term.software_type.default
+targetEntityType: taxonomy_term
+bundle: software_type
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true

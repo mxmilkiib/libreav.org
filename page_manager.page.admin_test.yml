@@ -1,0 +1,12 @@
+uuid: f3461d2a-92e6-493e-a2b7-668786064316
+langcode: en
+status: true
+dependencies: {  }
+id: admin_test
+label: 'Admin test'
+description: ''
+use_admin_theme: false
+path: /aadminn
+access_logic: and
+access_conditions: {  }
+parameters: {  }

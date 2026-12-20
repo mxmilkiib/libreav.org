@@ -1,0 +1,28 @@
+uuid: 2b500549-38c0-4f01-b91f-3f67acaf3679
+langcode: en
+status: true
+dependencies:
+  config:
+    - feeds.feed_type.releases_info
+    - field.storage.node.field_release_feed
+    - node.type.software
+id: node.software.field_release_feed
+field_name: field_release_feed
+entity_type: node
+bundle: software
+label: 'Release Feed'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:feeds_feed'
+  handler_settings:
+    target_bundles:
+      releases_info: releases_info
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,61 @@
+uuid: 8f15549d-eeb7-4f96-b66b-9400cbee7339
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_form_mode.media.media_library
+    - field.field.media.remote_image.field_media_image
+    - field.field.media.remote_image.field_remote
+    - image.style.thumbnail
+    - media.type.remote_image
+  module:
+    - field_layout
+    - hide_revision_field
+    - image
+    - layout_discovery
+third_party_settings:
+  field_layout:
+    id: layout_onecol
+    settings:
+      label: ''
+id: media.remote_image.media_library
+targetEntityType: media
+bundle: remote_image
+mode: media_library
+content:
+  field_media_image:
+    type: image_image
+    weight: 5
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  revision_log_message:
+    type: hide_revision_field_log_widget
+    weight: 80
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+      show: true
+      default: ''
+      permission_based: false
+      allow_user_settings: true
+      hide_revision: false
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_remote: true
+  langcode: true
+  path: true
+  status: true
+  uid: true

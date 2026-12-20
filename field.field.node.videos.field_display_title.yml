@@ -1,0 +1,19 @@
+uuid: 8603b140-bf31-4110-8a32-b630981139b0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_display_title
+    - node.type.videos
+id: node.videos.field_display_title
+field_name: field_display_title
+entity_type: node
+bundle: videos
+label: Title
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

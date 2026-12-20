@@ -1,0 +1,203 @@
+uuid: cb6f4210-177c-4f9f-b158-4178de6e86d7
+langcode: en
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.full
+    - field.field.node.software.body
+    - field.field.node.software.field_announcements
+    - field.field.node.software.field_developers
+    - field.field.node.software.field_display_title
+    - field.field.node.software.field_forum
+    - field.field.node.software.field_home_page
+    - field.field.node.software.field_license
+    - field.field.node.software.field_original_release_date
+    - field.field.node.software.field_platform
+    - field.field.node.software.field_release_feed
+    - field.field.node.software.field_rssatomfeed
+    - field.field.node.software.field_screenshot
+    - field.field.node.software.field_short_description
+    - field.field.node.software.field_software_eatures
+    - field.field.node.software.field_software_lanauge
+    - field.field.node.software.field_software_type
+    - field.field.node.software.field_source
+    - field.field.node.software.field_submitter
+    - field.field.node.software.field_youtube
+    - image.style.max_650x650
+    - node.type.software
+  module:
+    - layout_builder
+    - link
+    - media
+    - text
+    - user
+    - youtube
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: node.software.full
+targetEntityType: node
+bundle: software
+mode: full
+content:
+  body:
+    type: text_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 0
+    region: left
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: second
+  field_announcements:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_developers:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 13
+    region: first
+  field_home_page:
+    type: link
+    label: inline
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 1
+    region: left
+  field_license:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_platform:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 12
+    region: first
+  field_rssatomfeed:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 14
+    region: second
+  field_screenshot:
+    type: media_thumbnail
+    label: visually_hidden
+    settings:
+      image_link: media
+      image_style: max_650x650
+    third_party_settings: {  }
+    weight: 7
+    region: right
+  field_short_description:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 15
+    region: second
+  field_software_eatures:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: left
+  field_software_lanauge:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_software_type:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 4
+    region: left
+  field_source:
+    type: link
+    label: inline
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: left
+  field_youtube:
+    type: youtube_video
+    label: above
+    settings:
+      youtube_size: 450x315
+      youtube_width: ''
+      youtube_height: ''
+      youtube_autoplay: false
+      youtube_mute: false
+      youtube_loop: false
+      youtube_controls: false
+      youtube_autohide: false
+      youtube_iv_load_policy: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  flippy_pager:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: second
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: left
+hidden:
+  field_display_title: true
+  field_forum: true
+  field_original_release_date: true
+  field_release_feed: true
+  field_submitter: true
+  langcode: true
+  search_api_excerpt: true

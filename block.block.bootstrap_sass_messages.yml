@@ -1,0 +1,22 @@
+uuid: 597f90c9-3aa6-4f39-9685-3dfa77ff7b8c
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - bootstrap_sass
+_core:
+  default_config_hash: iIy-YIc9d9s1isAtTIKWDBKd6kd2r6LxoYz_-hkLJco
+id: bootstrap_sass_messages
+theme: bootstrap_sass
+region: top_header
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

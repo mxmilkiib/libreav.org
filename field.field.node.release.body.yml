@@ -1,0 +1,26 @@
+uuid: 18b14133-bb89-41e6-aaad-ee723ddc6f91
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.release
+  module:
+    - allowed_formats
+    - text_with_summary
+id: node.release.body
+field_name: body
+entity_type: node
+bundle: release
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats:
+    - news_format
+field_type: text_with_summary

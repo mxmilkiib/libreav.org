@@ -1,0 +1,7 @@
+status: 1
+pattern: '[node:field_software] [node:field_version]'
+escape: false
+dependencies:
+  config:
+    - node.type.release
+new_content_behavior: 0

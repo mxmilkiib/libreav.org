@@ -1,0 +1,22 @@
+uuid: 38fdc349-f37a-4121-9466-b90746efb134
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.videos
+id: node.videos.promote
+field_name: promote
+entity_type: node
+bundle: videos
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

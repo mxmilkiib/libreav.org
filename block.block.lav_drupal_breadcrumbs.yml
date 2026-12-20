@@ -1,0 +1,22 @@
+uuid: 8a1cee41-f360-481b-a204-598ec7111638
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+  theme:
+    - lav_drupal
+_core:
+  default_config_hash: b6mUaCq5YPapRUABXRHfNTT6fxWIj5lgf0Mg4HaRJ_I
+id: lav_drupal_breadcrumbs
+theme: lav_drupal
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

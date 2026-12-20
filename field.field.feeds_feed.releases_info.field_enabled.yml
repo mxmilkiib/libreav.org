@@ -1,0 +1,23 @@
+uuid: 371dbd46-50b7-4da9-9fc3-cabddeda69e1
+langcode: en
+status: true
+dependencies:
+  config:
+    - feeds.feed_type.releases_info
+    - field.storage.feeds_feed.field_enabled
+id: feeds_feed.releases_info.field_enabled
+field_name: field_enabled
+entity_type: feeds_feed
+bundle: releases_info
+label: Enabled
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

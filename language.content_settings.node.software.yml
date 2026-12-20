@@ -1,0 +1,11 @@
+uuid: 4f31304f-6c24-4922-a74a-8efeff04742f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.software
+id: node.software
+target_entity_type_id: node
+target_bundle: software
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,40 @@
+uuid: 31c10f3b-c810-4e2d-b02a-59b3a23b033c
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.full_html
+    - filter.format.news_format
+    - node.type.news_item
+    - node.type.release
+  module:
+    - feeds
+    - file
+    - filter
+    - media
+    - node
+id: feeds
+label: Feeds
+weight: -5
+is_admin: null
+permissions:
+  - 'create news_item content'
+  - 'create news_items feeds'
+  - 'create release content'
+  - 'create releases_info feeds'
+  - 'delete own files'
+  - 'edit own news_item content'
+  - 'edit own release content'
+  - 'import news_items feeds'
+  - 'import releases_info feeds'
+  - 'schedule_import news_items feeds'
+  - 'schedule_import releases_info feeds'
+  - 'unlock news_items feeds'
+  - 'unlock releases_info feeds'
+  - 'update media'
+  - 'update news_items feeds'
+  - 'update releases_info feeds'
+  - 'use text format full_html'
+  - 'use text format news_format'
+  - 'view news_items feeds'
+  - 'view releases_info feeds'

@@ -1,0 +1,46 @@
+uuid: 18195385-8936-4a79-aebf-19e6cd646ce8
+langcode: en
+status: true
+dependencies:
+  config:
+    - feeds.feed_type.releases_info
+  module:
+    - comment
+    - contextual
+    - entity_reference_revisions
+    - feeds
+    - feeds_tamper
+    - field_permissions
+    - file
+    - media
+    - node
+    - system
+    - views_bulk_edit
+id: moderator
+label: Moderator
+weight: -7
+is_admin: null
+permissions:
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access files overview'
+  - 'access media overview'
+  - 'administer actions'
+  - 'administer comments'
+  - 'create field_release_feed'
+  - 'create releases_info feeds'
+  - 'delete any media'
+  - 'delete media'
+  - 'delete orphan revisions'
+  - 'delete own files'
+  - 'edit field_release_feed'
+  - 'edit own field_release_feed'
+  - 'import releases_info feeds'
+  - 'schedule_import releases_info feeds'
+  - 'tamper releases_info'
+  - 'unlock releases_info feeds'
+  - 'update any media'
+  - 'update media'
+  - 'update releases_info feeds'
+  - 'use views bulk edit'
+  - 'view releases_info feeds'

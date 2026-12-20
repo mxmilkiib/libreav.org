@@ -1,0 +1,7 @@
+# Defense/antispam configuration excluded from the public export.
+captcha_questions.settings.yml
+autoban.*.yml
+advban.*.yml
+# Renamed admin/user paths are intentional obscurity - never publish.
+rename_admin_paths.settings.yml
+social_auth.settings.yml

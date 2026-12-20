@@ -1,0 +1,37 @@
+uuid: a83e5cfe-9719-4707-a781-851606b1a45a
+langcode: en
+status: true
+dependencies:
+  module:
+    - field_permissions
+    - node
+    - options
+third_party_settings:
+  field_permissions:
+    permission_type: public
+id: node.field_feedback_subject
+field_name: field_feedback_subject
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: 'Some software info is missing, wrong or outdated'
+      label: 'Some software info is missing, wrong or outdated'
+    -
+      value: 'Something could be better about the theme'
+      label: 'Something could be better about the theme'
+    -
+      value: 'Something is missing from the possible Software features list'
+      label: 'Something is missing from the possible Software features list'
+    -
+      value: 'Something else'
+      label: 'Something else'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

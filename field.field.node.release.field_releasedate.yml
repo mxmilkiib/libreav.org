@@ -1,0 +1,21 @@
+uuid: 0ebc5de8-d68e-47fe-ac42-22d0bd2ef89b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_releasedate
+    - node.type.release
+  module:
+    - datetime
+id: node.release.field_releasedate
+field_name: field_releasedate
+entity_type: node
+bundle: release
+label: 'Release Date'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

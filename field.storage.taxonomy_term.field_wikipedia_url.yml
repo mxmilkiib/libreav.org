@@ -1,0 +1,23 @@
+uuid: 3c14533e-5993-400c-8e53-e6eae3f843cf
+langcode: en
+status: true
+dependencies:
+  module:
+    - field_permissions
+    - link
+    - taxonomy
+third_party_settings:
+  field_permissions:
+    permission_type: public
+id: taxonomy_term.field_wikipedia_url
+field_name: field_wikipedia_url
+entity_type: taxonomy_term
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

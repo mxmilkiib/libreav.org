@@ -1,0 +1,23 @@
+uuid: 91c84b22-ba24-4f93-8a84-7d1124283ded
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_spdx_url
+    - taxonomy.vocabulary.software_license
+  module:
+    - link
+id: taxonomy_term.software_license.field_spdx_url
+field_name: field_spdx_url
+entity_type: taxonomy_term
+bundle: software_license
+label: 'SPDX URL'
+description: 'A link to the SPDX page for the licence.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

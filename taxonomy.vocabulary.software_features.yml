@@ -1,0 +1,9 @@
+uuid: 6f3202c8-3a0a-4679-90be-4e5363938ea7
+langcode: en
+status: true
+dependencies: {  }
+name: 'Software features'
+vid: software_features
+description: null
+weight: -7
+new_revision: false

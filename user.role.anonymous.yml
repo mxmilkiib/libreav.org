@@ -1,0 +1,46 @@
+uuid: 2f467959-bb8f-4668-a632-aa287c358e67
+langcode: en
+status: true
+dependencies:
+  config:
+    - feeds.feed_type.news_items
+    - filter.format.basic_html
+    - filter.format.full_html
+    - filter.format.news_format
+    - filter.format.software_description
+    - media.type.image
+    - node.type.feedback
+    - node.type.software
+    - taxonomy.vocabulary.developer_s_
+    - taxonomy.vocabulary.software_license
+    - workflows.workflow.editorial
+  module:
+    - content_moderation
+    - feeds
+    - filter
+    - media
+    - node
+    - system
+    - taxonomy
+_core:
+  default_config_hash: pq_mEIu_B4widZN7Ap81iCJSjShFFdcL0jEiCi8VrDk
+id: anonymous
+label: 'Anonymous user'
+weight: -10
+is_admin: false
+permissions:
+  - 'access content'
+  - 'create feedback content'
+  - 'create image media'
+  - 'create media'
+  - 'create software content'
+  - 'create terms in developer_s_'
+  - 'create terms in software_license'
+  - 'edit any software content'
+  - 'use editorial transition create_new_draft'
+  - 'use text format basic_html'
+  - 'use text format full_html'
+  - 'use text format news_format'
+  - 'use text format software_description'
+  - 'view media'
+  - 'view news_items feeds'

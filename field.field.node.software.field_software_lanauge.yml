@@ -1,0 +1,29 @@
+uuid: 4e03fbdb-f4a2-4050-9968-a7b970a707a7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_software_lanauge
+    - node.type.software
+    - taxonomy.vocabulary.software_language
+id: node.software.field_software_lanauge
+field_name: field_software_lanauge
+entity_type: node
+bundle: software
+label: 'Software language'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      software_language: software_language
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,20 @@
+uuid: 8151a04c-50f3-4a86-a745-76456497e092
+langcode: en
+status: true
+dependencies:
+  theme:
+    - lav_drupal
+_core:
+  default_config_hash: osZQ9lL2jTdH5am4LJiZ29RaivhzOf6vCpoRy6FZwIE
+id: lav_drupal_local_actions
+theme: lav_drupal
+region: content
+weight: -10
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,23 @@
+uuid: 24dfdc31-f74b-4b6e-ae5c-e931c2d79aba
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.developer_s_
+  module:
+    - taxonomy
+id: developer
+label: Developer(s)
+type: 'canonical_entities:taxonomy_term'
+pattern: '/developer/[term:name]'
+selection_criteria:
+  1a1cf412-831e-4c44-a204-048d5a4e7fed:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      developer_s_: developer_s_
+selection_logic: and
+weight: -8
+relationships: {  }

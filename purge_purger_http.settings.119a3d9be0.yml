@@ -1,0 +1,16 @@
+label: 'HTTP Purger'
+id: 119a3d9be0
+name: 'HTTP Purger 119a3d9be0'
+invalidationtype: tag
+hostname: 127.0.0.1
+port: 443
+path: /purge
+request_method: PURGE
+scheme: https
+verify: false
+runtime_measurement: true
+timeout: 2.0
+connect_timeout: 1.0
+cooldown_time: 0.5
+max_requests: 100
+http_errors: false

@@ -1,0 +1,14 @@
+uuid: 5b3aab5f-f52e-41b5-b0f6-e2190f66cb0e
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.feeds
+  module:
+    - user
+id: user_remove_role_action.feeds
+label: 'Remove the Feeds role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: feeds
